@@ -4,5 +4,5 @@ msgspec==0.23.0
 orjson==3.13.0
 ormsgpack==1.13.1
 pyarrow==27.0.0
-rojson==0.5.0
+pyrojson==0.5.0
 zstandard==0.26.0
